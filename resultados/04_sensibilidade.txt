@@ -1,0 +1,36 @@
+                                        geral             1-12 (funcional) 
+Principal: >=150 min/sem no lazer       1.20 (1.14; 1.27) 1.16 (1.10; 1.23)
+S1: qualquer atividade no lazer         1.15 (1.11; 1.20) 1.12 (1.07; 1.17)
+S2: minutos/sem (razão de médias)       1.17 (1.09; 1.24) 1.12 (1.04; 1.20)
+S3: + dificuldade para comer (mediador) 1.20 (1.13; 1.26) 1.16 (1.10; 1.23)
+S4: só sem doença crônica               1.17 (1.08; 1.26) 1.12 (1.03; 1.22)
+S5: só 18-59 anos                       1.18 (1.11; 1.25) 1.15 (1.08; 1.23)
+                                        13-31             edêntulo         
+Principal: >=150 min/sem no lazer       1.49 (1.22; 1.82) 2.07 (1.47; 2.90)
+S1: qualquer atividade no lazer         1.38 (1.18; 1.61) 1.63 (1.22; 2.19)
+S2: minutos/sem (razão de médias)       1.53 (1.28; 1.84) 1.84 (1.32; 2.58)
+S3: + dificuldade para comer (mediador) 1.38 (1.13; 1.70) 1.73 (1.23; 2.42)
+S4: só sem doença crônica               1.81 (1.24; 2.63) 3.41 (1.79; 6.49)
+S5: só 18-59 anos                       1.45 (1.09; 1.93) 3.54 (1.80; 6.93)
+
+Dificuldade regular ou maior para comer (%), por perda × prótese:
+                          perda_cat protese
+1-12 (funcional).0 1-12 (funcional)       0
+13-31.0                       13-31       0
+edêntulo.0                 edêntulo       0
+1-12 (funcional).1 1-12 (funcional)       1
+13-31.1                       13-31       1
+edêntulo.1                 edêntulo       1
+                   I(as.numeric(dif_comer_cat == "regular_mais"))          se
+1-12 (funcional).0                                     0.04240890 0.001837257
+13-31.0                                                0.26767592 0.013898085
+edêntulo.0                                             0.38334542 0.030865793
+1-12 (funcional).1                                     0.04470328 0.002995382
+13-31.1                                                0.11494050 0.005642969
+edêntulo.1                                             0.11082520 0.005417429
+
+E-values (estimativa; limite inferior do IC):
+geral              RP 1.20 -> E 1.69 ; IC inf 1.14 -> E 1.54
+1-12 (funcional)   RP 1.16 -> E 1.59 ; IC inf 1.10 -> E 1.43
+13-31              RP 1.49 -> E 2.34 ; IC inf 1.22 -> E 1.74
+edêntulo          RP 2.07 -> E 3.56 ; IC inf 1.47 -> E 2.30

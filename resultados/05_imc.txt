@@ -1,0 +1,38 @@
+n com antropometria medida (18+): 6569 
+                          perda_cat protese statistic.imc statistic.obeso
+1-12 (funcional).0 1-12 (funcional)       0          27.1           0.259
+13-31.0                       13-31       0          26.3           0.222
+edêntulo.0                 edêntulo       0          27.2           0.287
+1-12 (funcional).1 1-12 (funcional)       1          27.0           0.228
+13-31.1                       13-31       1          28.2           0.388
+edêntulo.1                 edêntulo       1          27.5           0.270
+                   statistic.baixo_peso
+1-12 (funcional).0               0.0386
+13-31.0                          0.0300
+edêntulo.0                       0.0400
+1-12 (funcional).1               0.0103
+13-31.1                          0.0204
+edêntulo.1                       0.0229
+                  
+                      0    1 <NA>
+  0 perdidos          0    0 1359
+  1-12 (funcional) 2326  960    0
+  13-31             226  770    0
+  edêntulo          126  802    0
+
+[ todos com perda ]
+  Diferença de IMC (kg/m2): -0.74 (-1.21; -0.27) 
+  RP obesidade: 0.82 (0.67; 1.00) 
+  RP baixo peso: 0.84 (0.42; 1.68) 
+
+[ 13-31 + edêntulos ]
+  Diferença de IMC (kg/m2): -0.13 (-1.10; 0.83) 
+  RP obesidade: 1.02 (0.70; 1.48) 
+  RP baixo peso: 1.14 (0.46; 2.87) 
+
+== Gradiente de perda dentária (todos os adultos com antropometria), M4 ==
+perda_cat1-12 (funcional) | dif IMC -0.78 (-2.25; 0.68) | RP obesidade 0.87 (0.65; 1.15) 
+perda_cat13-31 | dif IMC -0.57 (-1.78; 0.64) | RP obesidade 1.18 (0.92; 1.50) 
+perda_catedêntulo | dif IMC -0.16 (-1.77; 1.45) | RP obesidade 1.06 (0.77; 1.46) 
+
+Proteção ajustada também por atividade no lazer: dif IMC -0.73 (-1.21; -0.25) 

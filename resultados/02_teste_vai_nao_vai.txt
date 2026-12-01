@@ -1,0 +1,44 @@
+Adultos 18+: 88531 | % ativo no lazer (ponderado): 29.5 
+
+perda_cat
+      0 perdidos 1-12 (funcional)            13-31         edêntulo 
+            28.0             50.6             11.1             10.3 
+                        perda_cat     ativo          se     n
+0 perdidos             0 perdidos 0.3812691 0.006050377 20612
+1-12 (funcional) 1-12 (funcional) 0.3034135 0.004150809 45109
+13-31                       13-31 0.1843243 0.006599803 12112
+edêntulo                 edêntulo 0.1350211 0.006145221 10698
+                          perda_cat protese      ativo          se
+1-12 (funcional).0 1-12 (funcional)       0 0.29449116 0.004660973
+13-31.0                       13-31       0 0.11060027 0.010236209
+edêntulo.0                 edêntulo       0 0.05869122 0.010206756
+1-12 (funcional).1 1-12 (funcional)       1 0.32440322 0.007505051
+13-31.1                       13-31       1 0.20147918 0.007627483
+edêntulo.1                 edêntulo       1 0.14541204 0.006514916
+
+[ 18-39 ]
+                          perda_cat protese      ativo          se
+1-12 (funcional).0 1-12 (funcional)       0 0.33210689 0.006847518
+13-31.0                       13-31       0 0.11560203 0.038887493
+edêntulo.0                 edêntulo       0 0.08146266 0.057691545
+1-12 (funcional).1 1-12 (funcional)       1 0.36371290 0.018605059
+13-31.1                       13-31       1 0.19882057 0.031071395
+edêntulo.1                 edêntulo       1 0.07843542 0.032795340
+
+[ 40-59 ]
+                          perda_cat protese      ativo          se
+1-12 (funcional).0 1-12 (funcional)       0 0.26113038 0.007701707
+13-31.0                       13-31       0 0.11742850 0.017837964
+edêntulo.0                 edêntulo       0 0.03852582 0.014881231
+1-12 (funcional).1 1-12 (funcional)       1 0.32205292 0.009827872
+13-31.1                       13-31       1 0.20255382 0.011517646
+edêntulo.1                 edêntulo       1 0.18042987 0.017344769
+
+[ 60+ ]
+                          perda_cat protese      ativo          se
+1-12 (funcional).0 1-12 (funcional)       0 0.21951073 0.012209080
+13-31.0                       13-31       0 0.10403607 0.012398372
+edêntulo.0                 edêntulo       0 0.06356343 0.012525495
+1-12 (funcional).1 1-12 (funcional)       1 0.30417825 0.013030769
+13-31.1                       13-31       1 0.20066722 0.009772825
+edêntulo.1                 edêntulo       1 0.13643317 0.006951026

@@ -1,0 +1,7 @@
+dados_brutos/
+documentacao/
+analise/
+*.zip
+*.txt.gz
+.DS_Store
+.Rhistory
