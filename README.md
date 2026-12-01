@@ -1,5 +1,7 @@
 # Dental prostheses and leisure-time physical activity in Brazilian adults with tooth loss (PNS 2019)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24719982.svg)](https://doi.org/10.5281/zenodo.24719982)
+
 Analysis code for a cross-sectional study using the 2019 Brazilian National Health Survey (Pesquisa Nacional de Saúde, PNS 2019, IBGE). Among adults aged 18 years or older with at least one missing tooth, we estimate the association between dental prosthesis use and sufficient leisure-time physical activity (≥150 min/week of moderate-equivalent activity), accounting for the complex survey design. Measured body mass index (anthropometry subsample) is a secondary outcome.
 
 ## Data
@@ -32,3 +34,6 @@ R 4.6.2 with the `survey` package 4.5 (base R otherwise).
 
 ## Licence
 MIT.
+
+## How to cite
+Baptista RR. Code for: Dental prosthesis use and leisure-time physical activity among adults with tooth loss, a nationwide cross-sectional study in Brazil (PNS 2019). Version v1.0.0. Zenodo; 2026. https://doi.org/10.5281/zenodo.24719982
