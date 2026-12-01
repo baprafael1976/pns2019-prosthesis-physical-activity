@@ -5,3 +5,4 @@ analise/
 *.txt.gz
 .DS_Store
 .Rhistory
+*.tif
