@@ -26,6 +26,7 @@ From the project folder: `Rscript codigo_R/rodar_tudo.R` (about 2 minutes).
 | `04_sensibilidade.R` | Alternative outcomes, chewing difficulty as mediator, restrictions, E-values |
 | `05_imc.R` | Secondary outcome: measured BMI, obesity and underweight |
 | `06_tabelas_figura.R` | Final tables (English, CSV) and Figure 1 (forest plot; PDF, PNG and TIFF) |
+| `07_graphical_abstract.R` | Graphical abstract (PNG and TIFF) |
 
 Outputs are written to `resultados/`; the versions obtained by the author are included.
 
