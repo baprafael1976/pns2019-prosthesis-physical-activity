@@ -30,6 +30,9 @@ From the project folder: `Rscript codigo_R/rodar_tudo.R` (about 2 minutes).
 
 Outputs are written to `resultados/`; the versions obtained by the author are included.
 
+## Descriptive statistics (supplementary)
+`descritiva/descritiva.R` computes descriptive statistics of the analytic file (mean, SD, median, mode, minimum, maximum, quartiles, unweighted and survey-weighted) for all adults, for adults with tooth loss and for the anthropometry subsample, plus weighted frequency tables for the categorical variables, and draws 11 illustrative figures (age-sex pyramid, sociodemographic profile, tooth loss by age, scatter of age by teeth lost, leisure-time activity, BMI and others). Labels and comments are in Portuguese; the PNG device uses `type = "quartz"` (macOS), change it to `"cairo"` on other systems. It needs `analise/base_analitica.csv` (created by `01_preparar_base.R`) and the `survey` package. Run from the project folder: `Rscript descritiva/descritiva.R`. Tables and figures are written to `descritiva/` and are not versioned here.
+
 ## Software
 R 4.6.2 with the `survey` package 4.5 (base R otherwise).
 
